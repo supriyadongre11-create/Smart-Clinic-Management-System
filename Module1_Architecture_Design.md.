@@ -1,0 +1,141 @@
+# Smart Clinic Management System
+## Module 1 – Architecture Design Document
+
+### 1. Project Overview
+
+The Smart Clinic Management System is a web-based application designed to automate clinic operations and improve communication between administrators, doctors and patients.
+
+The system provides patient registration, doctor management, appointment booking, appointment scheduling, authentication and reporting functionalities.
+
+### 2. Project Objectives
+
+- Automate clinic administration activities.
+- Provide online patient registration.
+- Allow patients to book appointments.
+- Enable doctors to manage their appointments.
+- Maintain patient and doctor information securely.
+- Generate appointment and clinic reports.
+- Provide role-based access control.
+
+### 3. User Roles
+
+| Role | Responsibilities |
+|---|---|
+| Admin | Manage doctors, patients and appointments |
+| Doctor | View appointments and patient information |
+| Patient | Register, log in and book appointments |
+
+### 4. Functional Requirements
+
+1. User registration and login.
+2. Role-based authentication and authorization.
+3. Patient profile management.
+4. Doctor profile management.
+5. Doctor availability management.
+6. Appointment booking.
+7. Appointment cancellation and rescheduling.
+8. Appointment status management.
+9. Patient medical history management.
+10. Notification management.
+11. Reports generation.
+
+### 5. Non-Functional Requirements
+
+- Security: JWT-based authentication.
+- Performance: Efficient database queries.
+- Scalability: Modular service architecture.
+- Reliability: Proper exception handling.
+- Maintainability: Layered application architecture.
+- Usability: Simple and responsive user interface.
+- Data integrity: Database constraints and validations.
+
+### 6. Technology Stack
+
+- Java 17
+- Spring Boot 3
+- Spring Data JPA
+- Hibernate
+- MySQL 8
+- MongoDB
+- Spring Security
+- JWT
+- HTML5, CSS3 and JavaScript
+- Maven
+- Git and GitHub
+- Postman
+
+### 7. System Architecture
+
+The application follows a layered architecture with logically separated services.
+
+**Presentation Layer**
+- HTML
+- CSS
+- JavaScript
+
+**Controller Layer**
+- AuthController
+- PatientController
+- DoctorController
+- AppointmentController
+- AdminController
+
+**Service Layer**
+- AuthService
+- PatientService
+- DoctorService
+- AppointmentService
+- NotificationService
+- ReportService
+
+**Repository Layer**
+- UserRepository
+- PatientRepository
+- DoctorRepository
+- AppointmentRepository
+
+**Database Layer**
+- MySQL for relational data.
+- MongoDB for document-based data.
+
+### 8. Microservices Identification
+
+| Service | Responsibility |
+|---|---|
+| Authentication Service | Registration, login and JWT |
+| Patient Service | Patient profile management |
+| Doctor Service | Doctor profile and availability |
+| Appointment Service | Booking and scheduling |
+| Notification Service | Appointment notifications |
+| Reporting Service | Clinic reports and statistics |
+
+### 9. Database Design Overview
+
+**MySQL Tables**
+- users
+- patients
+- doctors
+- appointments
+- doctor_availability
+- medical_records
+
+**MongoDB Collections**
+- notifications
+- activity_logs
+- medical_notes
+
+### 10. Security Architecture
+
+- Passwords will be stored using BCrypt hashing.
+- JWT tokens will authenticate API requests.
+- Admin, Doctor and Patient roles will have different permissions.
+- Protected endpoints will require valid authentication.
+- Input validation will be implemented.
+
+### 11. Expected Outcome
+
+The final application will provide a centralized platform for managing clinic operations, reducing manual work and improving appointment management.
+
+### 12. Conclusion
+
+The Smart Clinic Management System will use Java, Spring Boot, MySQL and MongoDB to develop a secure, scalable and maintainable clinic management application.
